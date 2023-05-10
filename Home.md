@@ -11,6 +11,9 @@ Welcome to the Maestro wiki!
 * dependency types/tokens for managing iterations/prev study workspace accessibility (i.e. `$(step.workspace)` constructs)
 * new dependency types for steps meant to be run at the same time
   * start steps after an initial step is running instead of completed, and close that initial step upon completion of the others
+* enhanced step controls
+  * user controlled monitoring (periodic or simultaneous paired steps) to use real time step output monitoring to trigger stoping the step and mark failed/success/etc
+    * e.g. useful for simulations where you don't know run times up front, or to catch a timestep crash early that needs stopping and tweaking to fix
 * unified resource spec to enable true system portability
 * composable specs (reuse batch blocks/env bits/etc): new `maestro compose [specs]` commmand
 * orchestration (facilities for bootstrapping allocations to submit work to
